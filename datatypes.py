@@ -28,5 +28,4 @@ list1=[10,20]
 list2=[10,20]
 print(id(list1))
 print(id(list2))
-print(isinstance(num1,int))
-
+print(isinstance(num1,int)
